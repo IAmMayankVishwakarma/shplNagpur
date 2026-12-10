@@ -17,7 +17,7 @@ export function contentDescription(item) {
   const bodyText = cleanText(item?.body || "");
   if (bodyText) return bodyText.slice(0, 157).replace(/\s+\S*$/, "").trim() + (bodyText.length > 157 ? "…" : "");
 
-  return "Explore healthcare, wellness and professional services from SHPL Care Network.";
+  return undefined;
 }
 
 export function pageMetadata(item, path, type = "website") {
@@ -25,13 +25,11 @@ export function pageMetadata(item, path, type = "website") {
   const title = item.meta?._yoast_wpseo_title?.trim() || item.title;
   const description = contentDescription(item);
   const url = `https://shplnagpur.com${path}`;
-  return {
+  const metadata = {
     title,
-    description,
     alternates: { canonical: url },
     openGraph: {
       title,
-      description,
       url,
       type,
       siteName: "SHPL Care Network",
@@ -39,9 +37,14 @@ export function pageMetadata(item, path, type = "website") {
     },
     twitter: {
       card: "summary",
-      title,
-      description
+      title
     },
     robots: { index: true, follow: true }
   };
+  if (description) {
+    metadata.description = description;
+    metadata.openGraph.description = description;
+    metadata.twitter.description = description;
+  }
+  return metadata;
 }

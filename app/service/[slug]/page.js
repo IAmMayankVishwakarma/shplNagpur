@@ -9,7 +9,8 @@ export function generateStaticParams() {
   return serviceRoutes.map((slug) => ({ slug }));
 }
 
-export function generateMetadata({ params }) {
+export async function generateMetadata({ params }) {
+  params = await params;
   const item = findMigrationItem("service", params.slug);
   if (!item) return {};
   const path = `/service/${params.slug}/`;
@@ -35,7 +36,8 @@ export function generateMetadata({ params }) {
   };
 }
 
-export default function ServicePage({ params }) {
+export default async function ServicePage({ params }) {
+  params = await params;
   const item = findMigrationItem("service", params.slug);
   if (!item) notFound();
   const reconstructed = reconstructedPages[params.slug];

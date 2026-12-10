@@ -1,6 +1,7 @@
 module.exports = {
   reactStrictMode: true,
   trailingSlash: true,
+  poweredByHeader: false,
   async headers() {
     return [
       {

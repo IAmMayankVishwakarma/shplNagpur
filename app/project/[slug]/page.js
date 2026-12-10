@@ -9,35 +9,33 @@ export function generateStaticParams() {
   return projectRoutes.map((slug) => ({ slug }));
 }
 
-export function generateMetadata({ params }) {
+export async function generateMetadata({ params }) {
+  params = await params;
   const item = findMigrationItem("project", params.slug);
   if (!item) return {};
   const path = `/project/${params.slug}/`;
   const reconstructed = reconstructedPages[params.slug];
   const metadata = pageMetadata(item, path);
   if (!reconstructed) return metadata;
-  const description = `${item.title} - SHPL Care Network.`;
   const title = `${item.title} - SHPL Care Network`;
   return {
     ...metadata,
     title,
-    description,
     openGraph: {
       ...metadata.openGraph,
       title,
-      description,
       images: [{ url: `https://shplnagpur.com${reconstructed.image}`, alt: reconstructed.alt }]
     },
     twitter: {
       ...metadata.twitter,
       title,
-      description,
       images: [`https://shplnagpur.com${reconstructed.image}`]
     }
   };
 }
 
-export default function ProjectPage({ params }) {
+export default async function ProjectPage({ params }) {
+  params = await params;
   const item = findMigrationItem("project", params.slug);
   if (!item) notFound();
   const reconstructed = reconstructedPages[params.slug];

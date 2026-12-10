@@ -9,14 +9,16 @@ export function generateStaticParams() {
   return [...mainRoutes, ...blogRoutes].map((slug) => ({ slug }));
 }
 
-export function generateMetadata({ params }) {
+export async function generateMetadata({ params }) {
+  params = await params;
   const item = findPageItem(params.slug);
   if (!item) return {};
   const path = `/${params.slug}/`;
   return pageMetadata(item, path, blogRoutes.includes(params.slug) ? "article" : "website");
 }
 
-export default function DynamicPage({ params }) {
+export default async function DynamicPage({ params }) {
+  params = await params;
   if (![...mainRoutes, ...blogRoutes].includes(params.slug)) notFound();
   const item = findPageItem(params.slug);
   if (!item) notFound();
