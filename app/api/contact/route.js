@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import { randomUUID } from "node:crypto";
 
 const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 const phonePattern = /^[+()\d\s-]{7,20}$/;
@@ -6,7 +7,9 @@ const inMemoryRequestTimes = new Map();
 const MAX_BODY_BYTES = 16 * 1024;
 
 function getClientIp(request) {
-  if (process.env.CONTACT_FORM_TRUST_PROXY !== "true") return "direct";
+  if (process.env.CONTACT_FORM_TRUST_PROXY !== "true") {
+    return `untrusted-${randomUUID()}`;
+  }
   return (request.headers.get("cf-connecting-ip")
     || request.headers.get("x-real-ip")
     || request.headers.get("x-forwarded-for")?.split(",")[0]?.trim()

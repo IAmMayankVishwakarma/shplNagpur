@@ -1,5 +1,31 @@
 # Media Migration Audit
 
+## Phase 4 verified source media
+
+The 19 service/project records have no exported body or Elementor image widget data, but WordPress featured-attachment IDs resolve to the following source-backed files. Each file exists locally and is not used on a different slug's reconstruction:
+
+| Original image URL | Local image path | Page | Alt text status | File existence | Recommended action |
+|---|---|---|---|---|---|
+| https://shplnagpur.com/wp-content/uploads/2025/06/vission.webp | /uploads/2025/06/vission.webp | /service/our-vision/ | Source attachment alt preserved | Exists | Use only on this source page |
+| https://shplnagpur.com/wp-content/uploads/2025/06/Values-1.webp | /uploads/2025/06/Values-1.webp | /service/our-values/ | Source attachment alt preserved | Exists | Use only on this source page |
+| https://shplnagpur.com/wp-content/uploads/2025/06/mission.webp | /uploads/2025/06/mission.webp | /service/our-mission/ | Source attachment alt preserved | Exists | Use only on this source page |
+| https://shplnagpur.com/wp-content/uploads/2025/06/shki-1.webp | /uploads/2025/06/shki-1.webp | /service/shravan-hospital-kidney-institute/ | Source attachment alt preserved | Exists | Use only on this source page |
+| https://shplnagpur.com/wp-content/uploads/2025/06/pnh.webp | /uploads/2025/06/pnh.webp | /service/pugalia-nursing-home/ | Source attachment alt preserved | Exists | Use only on this source page |
+| https://shplnagpur.com/wp-content/uploads/2025/06/kpk.webp | /uploads/2025/06/kpk.webp | /service/kpk-medical-agency-pharmacy/ | Source attachment alt preserved | Exists | Use only on this source page |
+| https://shplnagpur.com/wp-content/uploads/2025/06/neevarran.webp | /uploads/2025/06/neevarran.webp | /service/neevarran-laundry-drycleaners/ | Source attachment alt preserved | Exists | Use only on this source page |
+| https://shplnagpur.com/wp-content/uploads/2025/06/shpl.webp | /uploads/2025/06/shpl.webp | /service/shpl-management-consultancy/ | Source attachment alt preserved | Exists | Use only on this source page |
+| https://shplnagpur.com/wp-content/uploads/2025/06/matchbox.webp | /uploads/2025/06/matchbox.webp | /service/matchbox-design-studio/ | Source attachment alt preserved | Exists | Use only on this source page |
+| https://shplnagpur.com/wp-content/uploads/2025/06/Saage-Food.webp | /uploads/2025/06/Saage-Food.webp | /service/saage-food-crafters/ | Source attachment alt preserved | Exists | Use only on this source page |
+| https://shplnagpur.com/wp-content/uploads/2025/06/city-dhaba.webp | /uploads/2025/06/city-dhaba.webp | /service/the-city-dhaba/ | Source attachment alt preserved | Exists | Use only on this source page |
+| https://shplnagpur.com/wp-content/uploads/2025/04/Neevarran-Service-6-1.webp | /uploads/2025/04/Neevarran-Service-6-1.webp | /project/laundry-service/ | Source attachment alt preserved | Exists | Use only on this source page |
+| https://shplnagpur.com/wp-content/uploads/2025/04/Neevarran-Service-2-1.webp | /uploads/2025/04/Neevarran-Service-2-1.webp | /project/dry-cleaning-excellence/ | Source attachment alt preserved | Exists | Use only on this source page |
+| https://shplnagpur.com/wp-content/uploads/2025/04/Neevarran-Service-1-1.webp | /uploads/2025/04/Neevarran-Service-1-1.webp | /project/shoe-and-sneaker/ | Source attachment alt preserved | Exists | Use only on this source page |
+| https://shplnagpur.com/wp-content/uploads/2025/04/Neevarran-Service-8-1.webp | /uploads/2025/04/Neevarran-Service-8-1.webp | /project/wash-iron-service/ | Source attachment alt preserved | Exists | Use only on this source page |
+| https://shplnagpur.com/wp-content/uploads/2025/04/Neevarran-Service-7-1.webp | /uploads/2025/04/Neevarran-Service-7-1.webp | /project/pet-laundry-cleaning/ | Source attachment alt preserved | Exists | Use only on this source page |
+| https://shplnagpur.com/wp-content/uploads/2025/04/Neevarran-Service-3-1.webp | /uploads/2025/04/Neevarran-Service-3-1.webp | /project/house-deep-cleaning/ | Source attachment alt preserved | Exists | Use only on this source page |
+| https://shplnagpur.com/wp-content/uploads/2025/04/Neevarran-Service-5-1.webp | /uploads/2025/04/Neevarran-Service-5-1.webp | /project/curtain-and-upholstery/ | Source attachment alt preserved | Exists | Use only on this source page |
+| https://shplnagpur.com/wp-content/uploads/2025/04/Neevarran-Service-4-1.webp | /uploads/2025/04/Neevarran-Service-4-1.webp | /project/per-kg-wash/ | Source attachment alt preserved | Exists | Use only on this source page |
+
 | Original image URL | Local image path | Page | Alt text status | File existence | Recommended action |
 |---|---|---|---|---|---|
 | https://shplnagpur.com/wp-content/uploads/2025/07/About-Page-img.jpg | /uploads/2025/07/About-Page-img.jpg | page/about | Not available for every reference; source body/Elementor alt metadata may differ | Exists | Verify page relevance and preserve original alt text |
