@@ -7,7 +7,21 @@ import { blogRoutes } from "../../data/migratedRoutes";
 export const metadata = {
   title: "Healthcare Insights & News | SHPL Care Network",
   description: "Read SHPL Care Network articles on healthcare strategy, hospital leadership, workforce, wellness and community care.",
-  alternates: { canonical: "https://shplnagpur.com/blog/" }
+  alternates: { canonical: "https://shplnagpur.com/blog/" },
+  openGraph: {
+    title: "Healthcare Insights & News | SHPL Care Network",
+    description: "Read SHPL Care Network articles on healthcare strategy, hospital leadership, workforce, wellness and community care.",
+    url: "https://shplnagpur.com/blog/",
+    type: "website",
+    siteName: "SHPL Care Network",
+    images: ["/SHPL-Black-Logo.webp"]
+  },
+  twitter: {
+    card: "summary",
+    title: "Healthcare Insights & News | SHPL Care Network",
+    description: "Read SHPL Care Network articles on healthcare strategy, hospital leadership, workforce, wellness and community care."
+  },
+  robots: { index: true, follow: true }
 };
 
 export default function BlogPage() {

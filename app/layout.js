@@ -18,6 +18,11 @@ export const metadata = {
     type: "website",
     images: ["/SHPL-Black-Logo.webp"]
   },
+  twitter: {
+    card: "summary",
+    title: "SHPL Care Network, Nagpur",
+    description: "Integrated healthcare and wellness network serving Nagpur since 2004."
+  },
   robots: { index: true, follow: true }
 };
 

@@ -1,14 +1,46 @@
 import migrationData from "../migration-data.json";
+import sanitizeHtml from "sanitize-html";
 import Navbar from "./Navbar";
 import Footer from "./Footer";
 import site from "../content/siteContent";
 
 function cleanBody(body = "") {
-  return body
-    .replace(/<!--[\s\S]*?-->/g, "")
-    .replace(/<form[\s\S]*?<\/form>/gi, "")
+  const cleaned = body
     .replace(/https?:\/\/shplnagpur\.com\/wp-content\/uploads\//g, "/uploads/")
     .replace(/https?:\/\/www\.shplnagpur\.com\/wp-content\/uploads\//g, "/uploads/");
+  return sanitizeHtml(cleaned, {
+    allowedTags: [
+      "p", "br", "strong", "em", "b", "i", "u", "s", "blockquote",
+      "h1", "h2", "h3", "h4", "h5", "h6",
+      "ul", "ol", "li", "dl", "dt", "dd",
+      "a", "img", "figure", "figcaption",
+      "table", "thead", "tbody", "tfoot", "tr", "th", "td",
+      "div", "section", "article", "header", "footer", "main", "span",
+      "pre", "code", "hr", "iframe"
+    ],
+    allowedAttributes: {
+      a: ["href", "title", "target", "rel"],
+      img: ["src", "alt", "title", "width", "height", "loading"],
+      iframe: ["src", "title", "width", "height", "loading", "allowfullscreen", "referrerpolicy"],
+      "*": ["class", "id"]
+    },
+    allowedSchemes: ["http", "https", "mailto", "tel"],
+    allowProtocolRelative: false,
+    transformTags: {
+      a: (tagName, attribs) => {
+        const external = /^https?:\/\//i.test(attribs.href || "");
+        if (external) {
+          attribs.target = "_blank";
+          attribs.rel = "noopener noreferrer";
+        }
+        return { tagName, attribs };
+      },
+      iframe: (tagName, attribs) => {
+        const allowed = /^https:\/\/www\.google\.com\/maps\/embed\//.test(attribs.src || "");
+        return allowed ? { tagName, attribs } : { tagName: "span", attribs: {} };
+      }
+    }
+  });
 }
 
 export function findMigrationItem(type, slug) {
