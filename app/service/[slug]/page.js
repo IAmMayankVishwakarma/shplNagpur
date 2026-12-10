@@ -13,7 +13,26 @@ export function generateMetadata({ params }) {
   const item = findMigrationItem("service", params.slug);
   if (!item) return {};
   const path = `/service/${params.slug}/`;
-  return pageMetadata(item, path);
+  const reconstructed = reconstructedPages[params.slug];
+  const metadata = pageMetadata(item, path);
+  if (!reconstructed) return metadata;
+  return {
+    ...metadata,
+    title: reconstructed.seoTitle,
+    description: reconstructed.description,
+    openGraph: {
+      ...metadata.openGraph,
+      title: reconstructed.seoTitle,
+      description: reconstructed.description,
+      images: [{ url: `https://shplnagpur.com${reconstructed.image}`, alt: reconstructed.alt }]
+    },
+    twitter: {
+      ...metadata.twitter,
+      title: reconstructed.seoTitle,
+      description: reconstructed.description,
+      images: [`https://shplnagpur.com${reconstructed.image}`]
+    }
+  };
 }
 
 export default function ServicePage({ params }) {
@@ -26,6 +45,9 @@ export default function ServicePage({ params }) {
       kind="Our Services"
       featuredImage={reconstructed ? { src: reconstructed.image, alt: reconstructed.alt } : null}
     >
+      {reconstructed?.description ? (
+        <p className="lead-narrow">{reconstructed.description}</p>
+      ) : null}
       <p className="lead-narrow">
         <Link href="/contact-us/">Contact SHPL</Link> for inquiries about this service.
       </p>

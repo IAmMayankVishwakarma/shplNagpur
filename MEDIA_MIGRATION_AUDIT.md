@@ -1,5 +1,9 @@
 # Media Migration Audit
 
+## Phase 5 live-source verification
+
+The live WordPress REST API verified featured attachment IDs and source URLs for all 19 incomplete routes. Service excerpts and featured images are source-backed. Project REST records contain titles and featured media but empty content and no excerpt or Yoast meta description.
+
 ## Phase 4 verified source media
 
 The 19 service/project records have no exported body or Elementor image widget data, but WordPress featured-attachment IDs resolve to the following source-backed files. Each file exists locally and is not used on a different slug's reconstruction:

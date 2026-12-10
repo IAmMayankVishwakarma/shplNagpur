@@ -1,5 +1,6 @@
 import migrationData from "../migration-data.json";
 import sanitizeHtml from "sanitize-html";
+import Image from "next/image";
 import Navbar from "./Navbar";
 import Footer from "./Footer";
 import site from "../content/siteContent";
@@ -121,7 +122,15 @@ export default function MigratedPage({ item, kind = "Page", children, featuredIm
       <Navbar data={site} />
       <main>
         <section className="page-banner">
-          {(featuredImage?.src || image) ? <div className="page-banner-image" style={{ backgroundImage: `url("${featuredImage?.src || image}")` }} /> : null}
+          {(featuredImage?.src || image) ? (
+            <Image
+              className="page-banner-image"
+              src={featuredImage?.src || image}
+              alt={featuredImage?.alt || ""}
+              fill
+              sizes="(max-width: 768px) 100vw, 1920px"
+            />
+          ) : null}
           <div className="container position-relative">
             <span className="since-chip">{kind}</span>
             <h1>{item.title}</h1>

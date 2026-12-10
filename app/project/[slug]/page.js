@@ -13,7 +13,28 @@ export function generateMetadata({ params }) {
   const item = findMigrationItem("project", params.slug);
   if (!item) return {};
   const path = `/project/${params.slug}/`;
-  return pageMetadata(item, path);
+  const reconstructed = reconstructedPages[params.slug];
+  const metadata = pageMetadata(item, path);
+  if (!reconstructed) return metadata;
+  const description = `${item.title} - SHPL Care Network.`;
+  const title = `${item.title} - SHPL Care Network`;
+  return {
+    ...metadata,
+    title,
+    description,
+    openGraph: {
+      ...metadata.openGraph,
+      title,
+      description,
+      images: [{ url: `https://shplnagpur.com${reconstructed.image}`, alt: reconstructed.alt }]
+    },
+    twitter: {
+      ...metadata.twitter,
+      title,
+      description,
+      images: [`https://shplnagpur.com${reconstructed.image}`]
+    }
+  };
 }
 
 export default function ProjectPage({ params }) {

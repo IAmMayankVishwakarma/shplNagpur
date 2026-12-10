@@ -1,5 +1,9 @@
 # Content Migration Audit
 
+## Phase 5 live-source verification
+
+The live WordPress REST API was checked for all 19 routes. It confirms empty `content.rendered` bodies for every route. Eleven service records provide source excerpts and Yoast metadata. Eight project records provide only titles and featured attachments.
+
 | Exact URL | Title | Status | Elementor / layout signals | Missing or incomplete section |
 |---|---|---|---|---|
 | /contact-us/ | Contact Us | Partially migrated | creote-title-v1, creote-contact-form-v1, creote-contact-box-v1, html, social-icons | Elementor layout and content sequence require manual visual verification |
@@ -30,22 +34,22 @@
 | /verticals/ | Verticals | Partially migrated | creote-service-post-v1, html, heading, icon-list, creote-call-to-action-v1, creote-shape-box-v1 | Elementor layout and content sequence require manual visual verification |
 | /privacy-policy/ | Privacy Policy | Partially migrated | heading, html | Elementor layout and content sequence require manual visual verification |
 | /terms-conditions/ | Terms &amp; Conditions | Partially migrated | html | Elementor layout and content sequence require manual visual verification |
-| /project/laundry-service/ | Sofa and Carpet Cleaning | Blocked by missing source | Verified title and featured attachment | WordPress plain body and Elementor data are absent; source title and featured image are available only |
-| /project/dry-cleaning-excellence/ | Dry Cleaning Excellence | Blocked by missing source | Verified title and featured attachment | WordPress plain body and Elementor data are absent; source title and featured image are available only |
-| /project/shoe-and-sneaker/ | Shoe and Sneaker | Blocked by missing source | Verified title and featured attachment | WordPress plain body and Elementor data are absent; source title and featured image are available only |
-| /project/wash-iron-service/ | Wash &amp; Iron Service | Blocked by missing source | Verified title and featured attachment | WordPress plain body and Elementor data are absent; source title and featured image are available only |
-| /project/pet-laundry-cleaning/ | Pet Laundry Cleaning | Blocked by missing source | Verified title and featured attachment | WordPress plain body and Elementor data are absent; source title and featured image are available only |
-| /project/house-deep-cleaning/ | House Deep Cleaning | Blocked by missing source | Verified title and featured attachment | WordPress plain body and Elementor data are absent; source title and featured image are available only |
-| /project/curtain-and-upholstery/ | Curtain and Upholstery | Blocked by missing source | Verified title and featured attachment | WordPress plain body and Elementor data are absent; source title and featured image are available only |
-| /project/per-kg-wash/ | Per Kg Wash | Blocked by missing source | Verified title and featured attachment | WordPress plain body and Elementor data are absent; source title and featured image are available only |
-| /service/our-vision/ | Our Vision | Blocked by missing source | Verified title and featured attachment | WordPress plain body and Elementor data are absent; source title and featured image are available only |
-| /service/our-values/ | Our Values | Blocked by missing source | Verified title and featured attachment | WordPress plain body and Elementor data are absent; source title and featured image are available only |
-| /service/our-mission/ | Our Mission | Blocked by missing source | Verified title and featured attachment | WordPress plain body and Elementor data are absent; source title and featured image are available only |
-| /service/shravan-hospital-kidney-institute/ | Shravan Multispeciality Hospital &amp; Kidney Institute | Blocked by missing source | Verified title and featured attachment | WordPress plain body and Elementor data are absent; source title and featured image are available only |
-| /service/pugalia-nursing-home/ | Pugalia Nursing Home | Blocked by missing source | Verified title and featured attachment | WordPress plain body and Elementor data are absent; source title and featured image are available only |
-| /service/kpk-medical-agency-pharmacy/ | KPK Medical Agency Pharmacy | Blocked by missing source | Verified title and featured attachment | WordPress plain body and Elementor data are absent; source title and featured image are available only |
-| /service/neevarran-laundry-drycleaners/ | Neevarran Laundry &amp; Drycleaners | Blocked by missing source | Verified title and featured attachment | WordPress plain body and Elementor data are absent; source title and featured image are available only |
-| /service/shpl-management-consultancy/ | SHPL Management Consultancy | Blocked by missing source | Verified title and featured attachment | WordPress plain body and Elementor data are absent; source title and featured image are available only |
-| /service/matchbox-design-studio/ | Matchbox Design Studio | Blocked by missing source | Verified title and featured attachment | WordPress plain body and Elementor data are absent; source title and featured image are available only |
-| /service/saage-food-crafters/ | Saage Food Crafters | Blocked by missing source | Verified title and featured attachment | WordPress plain body and Elementor data are absent; source title and featured image are available only |
-| /service/the-city-dhaba/ | The City Dhaba | Blocked by missing source | Verified title and featured attachment | WordPress plain body and Elementor data are absent; source title and featured image are available only |
+| /project/laundry-service/ | Sofa and Carpet Cleaning | Blocked by missing source | Live title and featured attachment verified | Live REST content and excerpt are empty; no Elementor body recovered |
+| /project/dry-cleaning-excellence/ | Dry Cleaning Excellence | Blocked by missing source | Live title and featured attachment verified | Live REST content and excerpt are empty; no Elementor body recovered |
+| /project/shoe-and-sneaker/ | Shoe and Sneaker | Blocked by missing source | Live title and featured attachment verified | Live REST content and excerpt are empty; no Elementor body recovered |
+| /project/wash-iron-service/ | Wash &amp; Iron Service | Blocked by missing source | Live title and featured attachment verified | Live REST content and excerpt are empty; no Elementor body recovered |
+| /project/pet-laundry-cleaning/ | Pet Laundry Cleaning | Blocked by missing source | Live title and featured attachment verified | Live REST content and excerpt are empty; no Elementor body recovered |
+| /project/house-deep-cleaning/ | House Deep Cleaning | Blocked by missing source | Live title and featured attachment verified | Live REST content and excerpt are empty; no Elementor body recovered |
+| /project/curtain-and-upholstery/ | Curtain and Upholstery | Blocked by missing source | Live title and featured attachment verified | Live REST content and excerpt are empty; no Elementor body recovered |
+| /project/per-kg-wash/ | Per Kg Wash | Blocked by missing source | Live title and featured attachment verified | Live REST content and excerpt are empty; no Elementor body recovered |
+| /service/our-vision/ | Our Vision | Partially recovered | Live REST title, excerpt, Yoast metadata and featured attachment | Live WordPress body is empty; verified excerpt is implemented |
+| /service/our-values/ | Our Values | Partially recovered | Live REST title, excerpt, Yoast metadata and featured attachment | Live WordPress body is empty; verified excerpt is implemented |
+| /service/our-mission/ | Our Mission | Partially recovered | Live REST title, excerpt, Yoast metadata and featured attachment | Live WordPress body is empty; verified excerpt is implemented |
+| /service/shravan-hospital-kidney-institute/ | Shravan Multispeciality Hospital &amp; Kidney Institute | Partially recovered | Live REST title, excerpt, Yoast metadata and featured attachment | Live WordPress body is empty; verified excerpt is implemented |
+| /service/pugalia-nursing-home/ | Pugalia Nursing Home | Partially recovered | Live REST title, excerpt, Yoast metadata and featured attachment | Live WordPress body is empty; verified excerpt is implemented |
+| /service/kpk-medical-agency-pharmacy/ | KPK Medical Agency Pharmacy | Partially recovered | Live REST title, excerpt, Yoast metadata and featured attachment | Live WordPress body is empty; verified excerpt is implemented |
+| /service/neevarran-laundry-drycleaners/ | Neevarran Laundry &amp; Drycleaners | Partially recovered | Live REST title, excerpt, Yoast metadata and featured attachment | Live WordPress body is empty; verified excerpt is implemented |
+| /service/shpl-management-consultancy/ | SHPL Management Consultancy | Partially recovered | Live REST title, excerpt, Yoast metadata and featured attachment | Live WordPress body is empty; verified excerpt is implemented |
+| /service/matchbox-design-studio/ | Matchbox Design Studio | Partially recovered | Live REST title, excerpt, Yoast metadata and featured attachment | Live WordPress body is empty; verified excerpt is implemented |
+| /service/saage-food-crafters/ | Saage Food Crafters | Partially recovered | Live REST title, excerpt, Yoast metadata and featured attachment | Live WordPress body is empty; verified excerpt is implemented |
+| /service/the-city-dhaba/ | The City Dhaba | Partially recovered | Live REST title, excerpt, Yoast metadata and featured attachment | Live WordPress body is empty; verified excerpt is implemented |
