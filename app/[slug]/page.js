@@ -3,6 +3,7 @@ import MigratedPage, { findPageItem } from "../../components/MigratedPage";
 import { mainRoutes, blogRoutes } from "../../data/migratedRoutes";
 import { pageMetadata } from "../../data/seo";
 import ContactForm from "../../components/ContactForm";
+import { featuredImages } from "../../data/featuredImages";
 
 export function generateStaticParams() {
   return [...mainRoutes, ...blogRoutes].map((slug) => ({ slug }));
@@ -23,6 +24,7 @@ export default function DynamicPage({ params }) {
     <MigratedPage
       item={item}
       kind={blogRoutes.includes(params.slug) ? "SHPL Journal" : "SHPL Care Network"}
+      featuredImage={featuredImages[params.slug]}
     >
       {params.slug === "contact-us" ? <ContactForm /> : null}
     </MigratedPage>

@@ -94,3 +94,7 @@ main>section,.section-forest{padding:clamp(64px,9vw,112px) 0}
 .form-status{margin:1rem 0 0;font-weight:600}
 .form-status.success{color:var(--shpl-green-dk)}
 .form-status.error{color:#b42318}
+
+.blog-card-image{display:block;aspect-ratio:16/9;overflow:hidden;border-radius:12px;margin-bottom:1rem;background:var(--shpl-sage)}
+.blog-card-image img{width:100%;height:100%;object-fit:cover;transition:transform .25s ease}
+.blog-card-image:hover img{transform:scale(1.02)}

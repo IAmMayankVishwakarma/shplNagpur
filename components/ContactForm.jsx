@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 
 const initial = { name: "", email: "", phone: "", subject: "", message: "", company: "", startedAt: "" };
 
@@ -10,12 +10,17 @@ export default function ContactForm() {
   const [status, setStatus] = useState("idle");
   const [statusMessage, setStatusMessage] = useState("");
 
+  useEffect(() => {
+    setValues((current) => ({ ...current, startedAt: Date.now() }));
+  }, []);
+
   function validate() {
     const next = {};
     if (values.name.trim().length < 2) next.name = "Please enter your name.";
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(values.email.trim())) next.email = "Please enter a valid email address.";
     if (values.phone && !/^[+()\d\s-]{7,20}$/.test(values.phone.trim())) next.phone = "Please enter a valid phone number.";
     if (values.subject.trim().length < 2) next.subject = "Please enter a subject.";
+    if (values.message.trim().length < 10) next.message = "Please enter a meaningful message of at least 10 characters.";
     if (values.message.trim().length > 2000) next.message = "Message must be 2000 characters or fewer.";
     return next;
   }

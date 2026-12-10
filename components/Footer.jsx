@@ -1,5 +1,6 @@
 "use client";
 import { MapPin, Phone, Mail } from "lucide-react";
+import Link from "next/link";
 
 export default function Footer({ data }) {
   const { brand, contact, nav } = data;
@@ -10,12 +11,12 @@ export default function Footer({ data }) {
           <div className="col-lg-5">
             <h4 className="h3 mb-3">{brand.name}</h4>
             <p>{contact.footerNote}</p>
-            <a href={`mailto:${brand.email}`} className="btn btn-shpl mt-2">Get In Touch</a>
+            <Link href="/contact-us/" className="btn btn-shpl mt-2">Get In Touch</Link>
           </div>
           <div className="col-md-6 col-lg-3">
             <h5 className="mb-3">Explore</h5>
             <ul className="list-unstyled d-grid gap-2">
-              {nav.map((n) => <li key={n.label}><a href={n.href}>{n.label}</a></li>)}
+              {nav.map((n) => <li key={n.label}><Link href={n.href}>{n.label}</Link></li>)}
             </ul>
           </div>
           <div className="col-md-6 col-lg-4">

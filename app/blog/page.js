@@ -3,6 +3,8 @@ import Footer from "../../components/Footer";
 import migrationData from "../../migration-data.json";
 import site from "../../content/siteContent";
 import { blogRoutes } from "../../data/migratedRoutes";
+import Link from "next/link";
+import { featuredImages } from "../../data/featuredImages";
 
 export const metadata = {
   title: "Healthcare Insights & News | SHPL Care Network",
@@ -36,7 +38,12 @@ export default function BlogPage() {
             {posts.map((post) => (
               <div className="col-md-6 col-lg-4" key={post.slug}>
                 <article className="blog-card h-100">
-                  <h2 className="h4"><a href={`/${post.slug}/`}>{post.title}</a></h2>
+                  {featuredImages[post.slug] ? (
+                    <Link className="blog-card-image" href={`/${post.slug}/`} aria-label={`Read ${post.title}`}>
+                      <img src={featuredImages[post.slug].src} alt={featuredImages[post.slug].alt} loading="lazy" />
+                    </Link>
+                  ) : null}
+                  <h2 className="h4"><Link href={`/${post.slug}/`}>{post.title}</Link></h2>
                   <p>{post.meta?._yoast_wpseo_metadesc || "Read this article from SHPL Care Network."}</p>
                   <a className="btn btn-shpl" href={`/${post.slug}/`}>Read Article</a>
                 </article>

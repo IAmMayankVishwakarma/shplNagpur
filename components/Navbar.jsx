@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useState } from "react";
 import { Phone, Mail, Clock } from "lucide-react";
+import Link from "next/link";
 
 export default function Navbar({ data }) {
   const [scrolled, setScrolled] = useState(false);
@@ -23,9 +24,9 @@ export default function Navbar({ data }) {
       </div>
       <nav className={`navbar navbar-expand-lg glass-nav ${scrolled ? "scrolled" : ""}`} aria-label="Primary">
         <div className="container">
-          <a className="navbar-brand" href="/">
+          <Link className="navbar-brand" href="/">
             <img src={brand.logo} alt={brand.name} height="46" />
-          </a>
+          </Link>
           <button className="navbar-toggler border-0" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-label="Toggle menu">
             <span className="navbar-toggler-icon" />
           </button>
@@ -33,11 +34,11 @@ export default function Navbar({ data }) {
             <ul className="navbar-nav mx-auto">
               {nav.map((n) => (
                 <li className="nav-item" key={n.label}>
-                  <a className="nav-link px-3" href={n.href}>{n.label}</a>
+                  <Link className="nav-link px-3" href={n.href}>{n.label}</Link>
                 </li>
               ))}
             </ul>
-            <a className="btn btn-shpl" href={cta.href}>{cta.label}</a>
+            <Link className="btn btn-shpl" href={cta.href}>{cta.label}</Link>
           </div>
         </div>
       </nav>
