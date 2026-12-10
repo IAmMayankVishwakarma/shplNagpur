@@ -1,0 +1,26 @@
+==================FOR PROJECT RUN 
+# 1. Dependencies install karo
+npm install
+# 2. Public folder banao aur apna logo/hero image rakho
+mkdir public
+# public/logo.png aur public/hero.jpg yahan copy karo
+
+# 3. Dev server chalao (Next.js + TinaCMS local editor dono)
+npm run dev
+
+=================================TESTING THE PROJECT
+Website: http://localhost:3000
+Tina admin (editor): http://localhost:3000/admin/index.html
+
+
+================================ FOR PRODUCTION DEPLOYMENT
+npm run build
+npm run start
+
+
+Dhyan rakhne wali baatein:
+
+npm run dev me tinacms dev -c "next dev" chalta hai, jo pehli baar tina/__generated__ folder banata hai. Isliye seedha next dev mat chalao.
+Local me Tina bina login ke chalta hai. Production me editing ke liye Tina Cloud ka NEXT_PUBLIC_TINA_CLIENT_ID aur TINA_TOKEN ek .env.local file me daalna hoga.
+public/logo.png aur public/hero.jpg na ho to logo toot jaayega aur hero ka background khaali dikhega.
+Agar npm run build Tina ki wajah se fail ho, to pehle npx tinacms build alag se chala ke error dekho.

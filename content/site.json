@@ -1,0 +1,56 @@
+{
+  "brand": { "name": "SHPL Care Network", "logo": "/SHPL-Black-Logo.webp", "phone": "+91 98233 84548", "email": "feedback@shplnagpur.com", "hours": "Open 24×7 for emergencies" },
+  "nav": [
+    { "label": "Home", "href": "/" }, { "label": "About", "href": "/about/" },
+      { "label": "Verticals", "href": "/verticals/" }, { "label": "FAQs", "href": "/faqs/" },
+      { "label": "Careers", "href": "/careers/" }, { "label": "Contact Us", "href": "/contact-us/" }
+  ],
+  "cta": { "label": "Get In Touch", "href": "/contact-us/" },
+  "hero": {
+    "since": "Serving Nagpur since 2004",
+    "title": "Innovation with Purpose. Dedication with Impact.",
+    "sub": "Five connected care and wellness businesses, one standard: treat every patient the way we would treat family.",
+    "pills": [
+      { "label": "Hospital & Kidney Care", "href": "#verticals" },
+      { "label": "Pharmacy", "href": "#verticals" },
+      { "label": "Consultancy", "href": "#verticals" },
+      { "label": "Food & Wellness", "href": "#verticals" }
+    ],
+    "cards": [
+      { "title": "20+ years", "text": "Continuous care for Nagpur families" },
+      { "title": "5 verticals", "text": "Clinical, pharmacy, advisory, nutrition" }
+    ]
+  },
+  "verticals": [
+    { "id": "shravan", "name": "Shravan Multispeciality Hospital & Kidney Institute", "tag": "Hospital", "icon": "Hospital", "text": "Multispeciality inpatient care with a dedicated kidney institute for dialysis and renal treatment." },
+    { "id": "pugalia", "name": "Pugalia Nursing Home", "tag": "Nursing home", "icon": "BedDouble", "text": "Personal, close-to-home care for admissions, recovery and day procedures." },
+    { "id": "kpk", "name": "KPK Medical Agency Pharmacy", "tag": "Pharmacy", "icon": "Pill", "text": "Reliable medicine supply and pharmacy services for patients and institutions." },
+    { "id": "consultancy", "name": "SHPL Management Consultancy", "tag": "Consultancy", "icon": "Briefcase", "text": "Operations and management guidance for healthcare providers." },
+    { "id": "saage", "name": "Saage Food Crafters", "tag": "Nutrition", "icon": "Leaf", "text": "Wholesome, carefully made food that supports recovery and everyday wellness." }
+  ],
+  "milestones": [
+    { "value": 2004, "suffix": "", "label": "Year we began", "plain": true },
+    { "value": 5, "suffix": "", "label": "Care verticals" },
+    { "value": 20, "suffix": "+", "label": "Years of service" },
+    { "value": 2, "suffix": "", "label": "Ventures launching next" }
+  ],
+  "timeline": [
+    { "year": "2020", "title": "Network grows", "text": "Verticals begin working as one connected ecosystem." },
+    { "year": "2021", "title": "Capacity expands", "text": "Clinical and pharmacy services scale to meet demand." },
+    { "year": "2022", "title": "Advisory launches", "text": "Management consultancy extends our expertise to other providers." },
+    { "year": "2023+", "title": "Wellness widens", "text": "Food and lifestyle medicine join the care journey." }
+  ],
+  "about": {
+    "mission": "Deliver accessible, dependable healthcare and wellness services that make a measurable difference to every family we serve.",
+    "vision": "To be Central India's most trusted integrated care network.",
+    "clients": ["Add client logo 1", "Add client logo 2", "Add client logo 3", "Add client logo 4"]
+  },
+  "upcoming": [
+    { "name": "Ivify Lifestyle Medicine", "text": "Preventive, lifestyle-led care for long-term health." },
+    { "name": "SHPL Podcasts", "text": "Conversations on health, recovery and wellbeing." }
+  ],
+  "contact": {
+    "address": "Plot no. 495, Nandanvan Main Road, Nagpur, Maharashtra 440024",
+    "footerNote": "Innovation with Purpose. Dedication with Impact."
+  }
+}
