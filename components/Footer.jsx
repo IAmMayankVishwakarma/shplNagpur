@@ -10,7 +10,8 @@ export default function Footer({ data }) {
         <div className="row g-5">
           <div className="col-lg-5">
             <h4 className="h3 mb-3">{brand.name}</h4>
-            <p>{contact.footerNote}</p>
+            <p className="mb-2">{contact.footerNote}</p>
+            <p>Plot no. 495, Nandanvan Main Road, Nagpur, Maharashtra 440024</p>
             <Link href="/contact-us/" className="btn btn-shpl mt-2">Get In Touch</Link>
           </div>
           <div className="col-md-6 col-lg-3">

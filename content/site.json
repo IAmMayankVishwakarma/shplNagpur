@@ -1,53 +1,72 @@
 {
-  "brand": { "name": "SHPL Care Network", "logo": "/SHPL-Black-Logo.webp", "phone": "+91 98233 84548", "email": "feedback@shplnagpur.com", "hours": "Open 24×7 for emergencies" },
+  "brand": { "name": "SHPL Care Network", "logo": "/SHPL-Black-Logo.webp", "phone": "+91 9823384548", "email": "feedback@shplnagpur.com", "hours": "Open 24×7 for emergencies" },
   "nav": [
-    { "label": "Home", "href": "/" }, { "label": "About", "href": "/about/" },
-      { "label": "Verticals", "href": "/verticals/" }, { "label": "FAQs", "href": "/faqs/" },
-      { "label": "Careers", "href": "/careers/" }, { "label": "Contact Us", "href": "/contact-us/" }
+    { "label": "Home", "href": "/" },
+    { "label": "About", "href": "/#about" },
+    { "label": "Verticals", "href": "/#verticals" },
+    { "label": "Blogs", "href": "/blog/" },
+    { "label": "FAQs", "href": "/faqs/" },
+    { "label": "Contact Us", "href": "/contact-us/" }
   ],
   "cta": { "label": "Get In Touch", "href": "/contact-us/" },
   "hero": {
     "since": "Serving Nagpur since 2004",
-    "title": "Innovation with Purpose. Dedication with Impact.",
-    "sub": "Five connected care and wellness businesses, one standard: treat every patient the way we would treat family.",
+    "title": "Shravan Multispeciality Hospital & Kidney Institute",
+    "sub": "Leading Innovation in Kidney Care. Shravan Multispeciality Hospital & Kidney Institute delivers cutting-edge kidney care with expert doctors and a patient-first approach, setting new standards in renal health.",
     "pills": [
-      { "label": "Hospital & Kidney Care", "href": "#verticals" },
-      { "label": "Pharmacy", "href": "#verticals" },
-      { "label": "Consultancy", "href": "#verticals" },
-      { "label": "Food & Wellness", "href": "#verticals" }
+      { "label": "Hospital & Kidney Care", "href": "/service/shravan-hospital-kidney-institute/" },
+      { "label": "Maternal & Neonatal Care", "href": "/service/pugalia-nursing-home/" },
+      { "label": "Pharmacy", "href": "/service/kpk-medical-agency-pharmacy/" },
+      { "label": "Consultancy", "href": "/service/shpl-management-consultancy/" },
+      { "label": "Food & Wellness", "href": "/service/saage-food-crafters/" }
     ],
     "cards": [
-      { "title": "20+ years", "text": "Continuous care for Nagpur families" },
-      { "title": "5 verticals", "text": "Clinical, pharmacy, advisory, nutrition" }
+      { "title": "20+ years", "text": "A legacy of trusted care" },
+      { "title": "5 verticals", "text": "Clinical, pharmacy, advisory and nutrition" }
     ]
   },
   "verticals": [
-    { "id": "shravan", "name": "Shravan Multispeciality Hospital & Kidney Institute", "tag": "Hospital", "icon": "Hospital", "text": "Multispeciality inpatient care with a dedicated kidney institute for dialysis and renal treatment." },
-    { "id": "pugalia", "name": "Pugalia Nursing Home", "tag": "Nursing home", "icon": "BedDouble", "text": "Personal, close-to-home care for admissions, recovery and day procedures." },
-    { "id": "kpk", "name": "KPK Medical Agency Pharmacy", "tag": "Pharmacy", "icon": "Pill", "text": "Reliable medicine supply and pharmacy services for patients and institutions." },
-    { "id": "consultancy", "name": "SHPL Management Consultancy", "tag": "Consultancy", "icon": "Briefcase", "text": "Operations and management guidance for healthcare providers." },
-    { "id": "saage", "name": "Saage Food Crafters", "tag": "Nutrition", "icon": "Leaf", "text": "Wholesome, carefully made food that supports recovery and everyday wellness." }
+    { "id": "shravan", "name": "Shravan Multispeciality Hospital & Kidney Institute", "tag": "Hospital", "icon": "Hospital", "headline": "Leading Innovation in Kidney Care", "text": "Shravan Multispeciality Hospital & Kidney Institute delivers cutting-edge kidney care with expert doctors and a patient-first approach, setting new standards in renal health.", "href": "/service/shravan-hospital-kidney-institute/" },
+    { "id": "pugalia", "name": "Pugalia Nursing Home", "tag": "Maternal Care", "icon": "BedDouble", "headline": "Specialized Maternal and Neonatal Care", "text": "PNH is dedicated to providing exceptional maternal and neonatal healthcare. Focused on quality and compassion, we offer patient-centered care in a supportive environment for families.", "href": "/service/pugalia-nursing-home/" },
+    { "id": "kpk", "name": "KPK Medical Agency Pharmacy", "tag": "Pharmacy", "icon": "Pill", "headline": "Your Trusted Pharmacy for Medicines and Care", "text": "KPK Pharmacy in Nagpur provides 24/7 access to genuine medicines and health supplements with reliable delivery, along with specialized in-hospital pharmacy services.", "href": "/service/kpk-medical-agency-pharmacy/" },
+    { "id": "consultancy", "name": "SHPL Management Consultancy", "tag": "Consultancy", "icon": "Briefcase", "headline": "Optimizing Healthcare Operations", "text": "SHPL Management Consultancy Pvt. Ltd. streamlines hospital operations for top hospitals like Colours, Roy, and Icon, driving excellence and enhancing patient care.", "href": "/service/shpl-management-consultancy/" },
+    { "id": "saage", "name": "Saage Food Crafters", "tag": "Nutrition", "icon": "Leaf", "headline": "Nourishing Healthcare, One Meal at a Time", "text": "Saage Food Crafters delivers nutritious, high-quality meals designed to support patient recovery and well-being in hospitals and healthcare settings.", "href": "/service/saage-food-crafters/" }
   ],
   "milestones": [
-    { "value": 2004, "suffix": "", "label": "Year we began", "plain": true },
-    { "value": 5, "suffix": "", "label": "Care verticals" },
-    { "value": 20, "suffix": "+", "label": "Years of service" },
-    { "value": 2, "suffix": "", "label": "Ventures launching next" }
+    { "value": 2004, "suffix": "", "label": "Healthcare Solutions – Pioneering Innovations To Promote Better Health", "plain": true },
+    { "value": 24, "suffix": "×7", "label": "Man Hours Streamlined – Powered By Expertise. Driven By Excellence" },
+    { "value": 3, "suffix": "+", "label": "Healthcare Facilities Optimized – Guiding businesses with strategic expertise" },
+    { "value": 100, "suffix": "+", "label": "Skilled Professionals – Powered by expertise, driven by excellence" }
   ],
   "timeline": [
-    { "year": "2020", "title": "Network grows", "text": "Verticals begin working as one connected ecosystem." },
-    { "year": "2021", "title": "Capacity expands", "text": "Clinical and pharmacy services scale to meet demand." },
-    { "year": "2022", "title": "Advisory launches", "text": "Management consultancy extends our expertise to other providers." },
-    { "year": "2023+", "title": "Wellness widens", "text": "Food and lifestyle medicine join the care journey." }
+    { "year": "2020", "title": "Established SHPL", "text": "While the world stood still during COVID, our transformative journey began to elevate SHKI Hospital to the highest possible corporate standards." },
+    { "year": "2021", "title": "Pugalia Nursing Home", "text": "Pugalia Nursing Home was founded with a transformative vision to compassionately specialize and excel in maternal and neonatal healthcare." },
+    { "year": "2022", "title": "KPK Medical Agency Pharmacy", "text": "KPK was established to revolutionize and optimize superfast medicine delivery and offer in-hospital based pharmacy services." },
+    { "year": "2022", "title": "SHPL Management Consultancy", "text": "Established to provide comprehensive administration, marketing and operational support across industries, while specialising in healthcare." },
+    { "year": "2023", "title": "Matchbox Design Studio", "text": "Established to create exceptional and innovative interior designs, blending aesthetics with functionality and inspiring creativity." },
+    { "year": "2023", "title": "Saage Food Crafters", "text": "Established to ensure high-quality in-house hospital, mess and canteen services with hygiene and complete customer satisfaction." },
+    { "year": "2023", "title": "The City Dhhaba", "text": "Founded to bring a delightful array of flavors to East Nagpur, blending passion, authenticity and freshness, with a commitment to culinary excellence." },
+    { "year": "2023", "title": "Neevarran Laundry Drycleaners", "text": "Founded to deliver top-tier commercial and retail laundry services while streamlining hospital linen management in Nagpur and Akola." }
   ],
   "about": {
-    "mission": "Deliver accessible, dependable healthcare and wellness services that make a measurable difference to every family we serve.",
-    "vision": "To be Central India's most trusted integrated care network.",
-    "clients": ["Add client logo 1", "Add client logo 2", "Add client logo 3", "Add client logo 4"]
+    "intro": [
+      "Since April 2, 2004, SHPL Group has grown into a dynamic force, transforming everyday lives across healthcare, pharmacy, consultancy, hospitality, and beyond.",
+      "At our core lies a commitment to innovate with intent—whether it is delivering advanced care at Shravan Multispeciality Hospital & Kidney Institute, or reimagining urban comfort through Neevarran Laundry Easy. Every venture, every service, reflects our promise: to serve with integrity, empathy, and futuristic thinking.",
+      "We don’t just build services—we build trust, ecosystems, and better tomorrows."
+    ],
+    "mission": "Delivering innovative and impactful Solutions that Advance Health, Foster Growth, and Support Sustainable Development.",
+    "vision": "To establish a world-class, seamlessly integrated healthcare system in India, where exceptional medical expertise is combined with unparalleled patient care.",
+    "values": "Our core values shape every decision and action, strengthening our foundation and driving our success.",
+    "clients": ["Colours", "Roy", "Icon"]
   },
   "upcoming": [
-    { "name": "Ivify Lifestyle Medicine", "text": "Preventive, lifestyle-led care for long-term health." },
-    { "name": "SHPL Podcasts", "text": "Conversations on health, recovery and wellbeing." }
+    { "name": "Lifestyle Medicine Facility", "text": "A lifestyle medicine facility to offer therapies and vitamin injections for lasting health, recovery, beauty and wellness." },
+    { "name": "SHPL Podcasts", "text": "We’ll be rolling out more podcasts focused on hospital management and beyond!" }
+  ],
+  "blogs": [
+    { "title": "Why Transparency in Pricing Helps Patients Make Informed Decisions?", "href": "/why-transparency-in-pricing-helps-patients-make-informed-decisions/" },
+    { "title": "How Hospitals Can Improve Access to Emergency Healthcare in Rural Areas?", "href": "/how-hospitals-can-improve-access-to-emergency-healthcare-in-rural-areas/" },
+    { "title": "The Influence of Hospital Design on Mental Health and Wellbeing!", "href": "/the-influence-of-hospital-design-on-mental-health-and-wellbeing/" }
   ],
   "contact": {
     "address": "Plot no. 495, Nandanvan Main Road, Nagpur, Maharashtra 440024",

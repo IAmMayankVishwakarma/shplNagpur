@@ -17,7 +17,8 @@ function Counter({ to, suffix, plain }) {
 export default function Milestones({ data }) {
   return (
     <div className="container pb-5">
-      <h2 className="section-title mb-5">Two decades of steady growth</h2>
+      <h2 className="section-title mb-3">Milestones</h2>
+      <p className="lead-narrow mb-5">That inspire and validate our journey</p>
       <div className="row g-4">
         {data.milestones.map((m) => (
           <div className="col-6 col-lg-3" key={m.label}>
