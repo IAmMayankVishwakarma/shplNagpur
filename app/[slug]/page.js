@@ -6,7 +6,8 @@ import ContactForm from "../../components/ContactForm";
 import { featuredImages } from "../../data/featuredImages";
 
 export function generateStaticParams() {
-  return [...mainRoutes, ...blogRoutes].map((slug) => ({ slug }));
+  return [...mainRoutes.filter((slug) => !["about", "careers"].includes(slug)), ...blogRoutes]
+    .map((slug) => ({ slug }));
 }
 
 export async function generateMetadata({ params }) {
