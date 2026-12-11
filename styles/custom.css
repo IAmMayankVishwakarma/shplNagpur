@@ -61,6 +61,12 @@ main>section,.section-forest{padding:clamp(64px,9vw,112px) 0}
 .site-footer a:not(.btn):hover{color:#fff}
 .footer-rule{border-color:rgba(255,255,255,.1)}
 .logo-slot{height:72px;border-radius:12px;border:1px dashed rgba(46,125,50,.35);display:grid;place-items:center;color:#7a8a7d;font-size:.8rem;background:#fff}
+.faq-list{display:grid;gap:1rem}
+.faq-item{border:1px solid rgba(46,125,50,.14);border-radius:var(--shpl-r-md);padding:1.2rem 1.4rem;background:#fff;box-shadow:0 12px 30px rgba(30,36,32,.04)}
+.faq-item summary{cursor:pointer;font-weight:600;color:var(--shpl-ink);line-height:1.5}
+.faq-item summary::marker{color:var(--shpl-green)}
+.faq-number{color:var(--shpl-green);margin-right:.25rem}
+.faq-item p{margin:1rem 0 0;padding-left:2.5rem;line-height:1.7}
 
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 @media (max-width:991px){.hero-visual{min-height:320px}}

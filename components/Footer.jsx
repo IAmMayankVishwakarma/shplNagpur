@@ -1,34 +1,47 @@
-"use client";
 import { MapPin, Phone, Mail } from "lucide-react";
 import Link from "next/link";
 
 export default function Footer({ data }) {
-  const { brand, contact, nav } = data;
+  const { brand, contact } = data;
+  const quickLinks = [
+    { label: "Home", href: "/" },
+    { label: "About", href: "/about/" },
+    { label: "Careers", href: "/careers/" },
+    { label: "Contact Us", href: "/contact-us/" }
+  ];
   return (
     <footer className="site-footer" id="contact">
       <div className="container">
         <div className="row g-5">
-          <div className="col-lg-5">
+          <div className="col-md-6 col-lg-5">
             <h4 className="h3 mb-3">{brand.name}</h4>
+            <p className="fw-semibold">Healthcare, Pharmacy &amp; Food Services</p>
             <p className="mb-2">{contact.footerNote}</p>
-            <p>Plot no. 495, Nandanvan Main Road, Nagpur, Maharashtra 440024</p>
+            <p><MapPin size={16} className="me-2" />Plot no. 495, Nandanvan Main Road Nagpur, Maharashtra 440024</p>
             <Link href="/contact-us/" className="btn btn-shpl mt-2">Get In Touch</Link>
           </div>
-          <div className="col-md-6 col-lg-3">
-            <h5 className="mb-3">Explore</h5>
+          <div className="col-6 col-md-3 col-lg-2">
+            <h5 className="mb-3">Quick Links</h5>
             <ul className="list-unstyled d-grid gap-2">
-              {nav.map((n) => <li key={n.label}><Link href={n.href}>{n.label}</Link></li>)}
+              {quickLinks.map((link) => <li key={link.label}><Link href={link.href}>{link.label}</Link></li>)}
             </ul>
           </div>
-          <div className="col-md-6 col-lg-4">
-            <h5 className="mb-3">Visit or call</h5>
-            <p><MapPin size={16} className="me-2" />{contact.address}</p>
+          <div className="col-6 col-md-3 col-lg-3">
+            <h5 className="mb-3">Contact</h5>
             <p><Phone size={16} className="me-2" /><a href={`tel:${brand.phone}`}>{brand.phone}</a></p>
             <p><Mail size={16} className="me-2" /><a href={`mailto:${brand.email}`}>{brand.email}</a></p>
           </div>
+          <div className="col-md-6 col-lg-2">
+            <h5 className="mb-3">Subscribe Us</h5>
+            <p>Subscribe Us &amp; Receive Our Offers and Updates in Your Inbox Directly.</p>
+            <small>We do not share your email id.</small>
+          </div>
         </div>
         <hr className="footer-rule my-5" />
-        <small>© {new Date().getFullYear()} {brand.name}. All rights reserved.</small>
+        <div className="d-flex flex-column flex-md-row justify-content-between gap-2">
+          <small>© {new Date().getFullYear()} {brand.name}. All rights reserved.</small>
+          <small>Design &amp; Developed by WeDo.</small>
+        </div>
       </div>
     </footer>
   );
