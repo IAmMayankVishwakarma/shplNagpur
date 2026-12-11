@@ -9,11 +9,18 @@ export default function Footer({ data }) {
     { label: "Careers", href: "/careers/" },
     { label: "Contact Us", href: "/contact-us/" }
   ];
+  const verticalLinks = [
+    { label: "Shravan Multispeciality Hospital & Kidney Institute", href: "/kidney-care-hospital-nagpur/" },
+    { label: "Pugalia Nursing Home", href: "/pugalia-nursing-home/" },
+    { label: "KPK Medical Agency Pharmacy", href: "/kpk-medical-agency-pharmacy/" },
+    { label: "Neevarran Laundry", href: "/neevarran-laundry/" },
+    { label: "SHPL Management Consultancy", href: "/shpl-management-consultancy/" }
+  ];
   return (
     <footer className="site-footer" id="contact">
       <div className="container">
         <div className="row g-5">
-          <div className="col-md-6 col-lg-5">
+          <div className="col-md-6 col-lg-4">
             <h4 className="h3 mb-3">{brand.name}</h4>
             <p className="fw-semibold">Healthcare, Pharmacy &amp; Food Services</p>
             <p className="mb-2">{contact.footerNote}</p>
@@ -26,7 +33,13 @@ export default function Footer({ data }) {
               {quickLinks.map((link) => <li key={link.label}><Link href={link.href}>{link.label}</Link></li>)}
             </ul>
           </div>
-          <div className="col-6 col-md-3 col-lg-3">
+          <div className="col-6 col-md-4 col-lg-2">
+            <h5 className="mb-3">Verticals</h5>
+            <ul className="list-unstyled d-grid gap-2">
+              {verticalLinks.map((link) => <li key={link.label}><Link href={link.href}>{link.label}</Link></li>)}
+            </ul>
+          </div>
+          <div className="col-6 col-md-4 col-lg-2">
             <h5 className="mb-3">Contact</h5>
             <p><Phone size={16} className="me-2" /><a href={`tel:${brand.phone}`}>{brand.phone}</a></p>
             <p><Mail size={16} className="me-2" /><a href={`mailto:${brand.email}`}>{brand.email}</a></p>

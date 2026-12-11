@@ -76,6 +76,33 @@ main>section,.section-forest{padding:clamp(64px,9vw,112px) 0}
 .shki-facility-image{width:56px;height:56px;object-fit:contain;flex:0 0 auto}
 .shki-gallery-image{height:260px;object-fit:cover}
 .shki-care-cta{background:linear-gradient(135deg,#edf7ef,#fff)}
+.pnh-hero{padding:clamp(72px,10vw,140px) 0;color:#fff;background:linear-gradient(90deg,rgba(49,25,32,.88),rgba(49,25,32,.38)),url("/uploads/2025/07/PNH-Slider-image.webp") center/cover no-repeat}
+.pnh-hero-copy{max-width:760px}
+.pnh-hero h1{max-width:15ch;margin:1.25rem 0;font-size:clamp(2.5rem,5.5vw,4.6rem);line-height:1.05;color:#fff}
+.pnh-hero h2{color:#fff;font-size:clamp(1.35rem,2.4vw,2rem)}
+.pnh-hero p{max-width:64ch;font-size:1.1rem;line-height:1.75;color:rgba(255,255,255,.92)}
+.pnh-feature-list{padding-left:1.25rem;line-height:1.7}
+.pnh-feature-list li+li{margin-top:.7rem}
+.pnh-service-image{width:100%;height:160px;object-fit:cover;border-radius:var(--shpl-r-md)}
+.pnh-motherhood-cta{background:linear-gradient(135deg,#fbf0f3,#fff)}
+.pnh-gallery-image{height:240px;object-fit:cover}
+.kpk-hero{padding:clamp(72px,10vw,140px) 0;color:#fff;background:linear-gradient(90deg,rgba(24,36,26,.9),rgba(24,36,26,.42)),url("/uploads/2025/07/KPK-Slider-img.webp") center/cover no-repeat}
+.kpk-hero-copy{max-width:760px}
+.kpk-hero h1{max-width:15ch;margin:1.25rem 0;font-size:clamp(2.5rem,5.5vw,4.6rem);line-height:1.05;color:#fff}
+.kpk-hero h2{color:#fff;font-size:clamp(1.35rem,2.4vw,2rem)}
+.kpk-hero p{max-width:64ch;font-size:1.1rem;line-height:1.75;color:rgba(255,255,255,.92)}
+.kpk-about-image{width:100%;height:auto;max-height:440px;object-fit:cover}
+.kpk-franchise-cta{background:linear-gradient(135deg,#eff6ed,#fff)}
+.kpk-benefits{padding-left:1.25rem;line-height:1.7}
+.kpk-benefits li+li{margin-top:.65rem}
+.consultancy-hero{padding:clamp(72px,10vw,140px) 0;color:#fff;background:linear-gradient(90deg,rgba(18,34,32,.9),rgba(18,34,32,.4)),url("/uploads/2025/07/SHPL-slider-image.webp") center/cover no-repeat}
+.consultancy-hero-copy{max-width:760px}
+.consultancy-hero h1{max-width:15ch;margin:1.25rem 0;font-size:clamp(2.5rem,5.5vw,4.6rem);line-height:1.05;color:#fff}
+.consultancy-hero p{font-size:clamp(1.35rem,2.4vw,2rem);line-height:1.4;color:rgba(255,255,255,.95)}
+.consultancy-product-image{width:100%;height:240px;object-fit:contain;background:#fff;border-radius:var(--shpl-r-md)}
+.consultancy-cta{background:linear-gradient(135deg,#edf7ef,#fff)}
+.consultancy-client-logo{height:132px;padding:1rem;border-radius:var(--shpl-r-md);background:#fff;display:grid;place-items:center;box-shadow:0 12px 30px rgba(30,36,32,.06)}
+.consultancy-client-logo img{max-height:100px;width:100%;object-fit:contain}
 
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 @media (max-width:991px){.hero-visual{min-height:320px}}
